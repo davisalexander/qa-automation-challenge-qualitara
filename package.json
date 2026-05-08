@@ -1,0 +1,20 @@
+{
+  "name": "qa-automation-challenge",
+  "version": "1.0.0",
+  "description": "Playwright + TypeScript test suite for The Internet app",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "report": "npx playwright show-report",
+    "lint": "eslint ."
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "@typescript-eslint/eslint-plugin": "^8.32.0",
+    "@typescript-eslint/parser": "^8.32.0",
+    "eslint": "^9.25.0",
+    "eslint-plugin-playwright": "^2.2.0",
+    "typescript": "^5.8.0"
+  }
+}
